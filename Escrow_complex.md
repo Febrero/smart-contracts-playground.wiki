@@ -7,6 +7,7 @@ Write functionality:
 3. Withdraw,
 
 Read functionality:
+
 4. depositsOf
 5. primary
 
